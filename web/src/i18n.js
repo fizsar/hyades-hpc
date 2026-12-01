@@ -14,6 +14,10 @@ export const dict = {
     'cluster.cap': 'Posiciones reales (J2000) de las estrellas principales de las Híades. θ¹ y θ² forman una estrella doble real, por eso casi se solapan. La V se cierra en Aldebarán (línea de puntos): se ve en la misma dirección, pero no pertenece al cúmulo.',
     'tip.hint': 'ver en la arquitectura →', 'cluster.ald': 'no es del cúmulo',
 
+    'loop.h': 'Hyades en marcha',
+    'loop.intro': 'El clúster real en 35 segundos: sinfo, un trabajo MPI y un entrenamiento de MNIST con PyTorch lanzados con sbatch, squeue con los dos corriendo, la precisión subiendo, el fairshare y el límite de la QoS; y después el panel de Grafana mientras corren los trabajos.',
+    'loop.alt': 'Bucle de vídeo del clúster Hyades: una terminal donde se ejecutan sinfo, sbatch de un trabajo MPI y de un entrenamiento de MNIST con PyTorch, squeue con los dos trabajos en ejecución, la precisión del entrenamiento subiendo, sshare y el límite de la QoS; después, el panel de Grafana con los nodos y los trabajos en cola y en ejecución.',
+    'loop.note': 'Grabado de verdad en el clúster (terminal con asciinema, Grafana con Playwright). Las esperas largas están recortadas.',
     'arch.h': 'Arquitectura',
     'arch.intro': 'Pasa el ratón por un nodo, o tócalo, para ver qué hace. Todos los nodos comparten la misma imagen base (Rocky Linux 9).',
     'arch.chips': 'Nodos del clúster',
@@ -92,6 +96,10 @@ export const dict = {
     'cluster.cap': 'Real positions (J2000) of the main stars of the Hyades. θ¹ and θ² are a real double star, which is why they almost overlap. The V closes at Aldebaran (dotted line): it lies along the same line of sight but is not a member of the cluster.',
     'tip.hint': 'see it in the architecture →', 'cluster.ald': 'not in the cluster',
 
+    'loop.h': 'Hyades at work',
+    'loop.intro': 'The real cluster in 35 seconds: sinfo, an MPI job and a PyTorch MNIST training submitted with sbatch, squeue with both running, the accuracy climbing, fairshare and the QoS limit; then the Grafana dashboard while the jobs run.',
+    'loop.alt': 'Looping video of the Hyades cluster: a terminal running sinfo, sbatch for an MPI job and for a PyTorch MNIST training, squeue with both jobs running, the training accuracy climbing, sshare and the QoS limit; then the Grafana dashboard with the nodes and the queued and running jobs.',
+    'loop.note': 'Recorded for real on the cluster (terminal with asciinema, Grafana with Playwright). Long waits are trimmed.',
     'arch.h': 'Architecture',
     'arch.intro': 'Hover a node, or tap it, to see what it does. Every node shares the same base image (Rocky Linux 9).',
     'arch.chips': 'Cluster nodes',

@@ -51,6 +51,24 @@
   </section>
 
   <main>
+    <section id="loop" class="panel">
+      <h2><span class="dim">##</span> <span data-i18n="loop.h">Hyades en marcha</span></h2>
+      <p class="lede" data-i18n="loop.intro"></p>
+      <div class="loop-box">
+        <!-- AVIF → WebP → póster. Con prefers-reduced-motion solo se ve el póster. -->
+        <picture id="loop-pic">
+          <source type="image/avif" srcset="./media/hyades-demo.avif" media="(prefers-reduced-motion: no-preference)">
+          <source type="image/webp" srcset="./media/hyades-demo.webp" media="(prefers-reduced-motion: no-preference)">
+          <img src="./media/hyades-demo-poster.png" width="1280" height="800" loading="lazy" decoding="async" alt="" data-i18n-alt="loop.alt">
+        </picture>
+        <!-- Solo para iPhone/iPad (lo activa main.js): mismo bucle en MP4, sin controles -->
+        <video id="loop-video" muted loop playsinline preload="none" poster="./media/hyades-demo-poster.png" width="1280" height="800" hidden data-i18n-aria="loop.alt">
+          <source src="./media/hyades-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="fixed" data-i18n="loop.note"></p>
+    </section>
+
     <section id="arch" class="panel">
       <h2><span class="dim">##</span> <span data-i18n="arch.h">Arquitectura</span></h2>
       <p class="lede" data-i18n="arch.intro"></p>

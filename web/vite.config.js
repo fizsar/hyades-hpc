@@ -5,7 +5,7 @@ import { defineConfig } from 'vite'
 // 'wasm-unsafe-eval' (there is no WebAssembly here) and no third-party origins.
 // `npm run preview` serves the build with it. The dev server does not send it:
 // Vite's hot reload injects inline <style> tags.
-const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; " +
+const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; " +
   "connect-src 'self'; object-src 'none'; worker-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 
 export default defineConfig({

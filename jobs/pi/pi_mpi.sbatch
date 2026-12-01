@@ -9,4 +9,4 @@
 
 # Pi con MPI: 6 rangos repartidos en los 3 nodos de cálculo.
 echo "Nodos: $SLURM_JOB_NODELIST"
-mpirun /usr/local/bin/pi_mpi 400000000
+mpirun /usr/local/bin/pi_mpi "${PI_INTERVALS:-400000000}"

@@ -166,6 +166,11 @@ h3 { margin: 1.4rem 0 .6rem; font-size: .8rem; font-weight: 600; text-transform:
 .term-body .pd { color: var(--amber); font-weight: 600; }
 .tcur { color: var(--green); animation: blink 1s steps(2, start) infinite; }
 
+/* demo loop: plays by itself like a GIF, no controls */
+.loop-box { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--bg); line-height: 0; }
+.loop-box img, .loop-box video { width: 100%; height: auto; display: block; }
+.loop-box video[hidden] { display: none; }
+
 .shot { margin: 0; }
 .shot img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 12px; }
 

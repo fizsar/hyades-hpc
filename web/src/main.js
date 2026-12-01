@@ -5,6 +5,7 @@ import { startSky } from './sky.js'
 import { initCluster } from './cluster.js'
 import { initArch, renderInfo } from './arch.js'
 import { initTerminal } from './terminal.js'
+import { initLoop } from './loop.js'
 
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 const $ = (id) => document.getElementById(id)
@@ -17,6 +18,7 @@ initCluster($('cluster-svg'), $('cluster-tip'), (node) => {
   $('arch').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' })
 }, reduced)
 initTerminal($('term'), $('replay'), reduced)
+initLoop($('loop-pic'), $('loop-video'), reduced)
 
 function renderRows() {
   const learn = $('learn-body'), limits = $('limits-list')
