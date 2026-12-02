@@ -17,7 +17,7 @@ $FF -y -v error -i $M -frames:v $N24 -c:v libx264 -profile:v high -level 4.0 -pi
   -crf 26 -preset slow -movflags +faststart -an -r 24 $O/hyades-demo.mp4
 
 # Póster: primer fotograma
-$FF -y -v error -i $M -vf "scale=1280:800" -frames:v 1 $O/hyades-demo-poster.png
+$FF -y -v error -ss 22 -i $M -vf "scale=1280:800" -frames:v 1 $O/hyades-demo-poster.png
 
 # AVIF animado (1280x800, 15 fps)
 $FF -y -v error -i $M -vf "fps=15,format=yuv420p" -frames:v $N15 -f yuv4mpegpipe work/loop15.y4m
